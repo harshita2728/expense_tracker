@@ -1,0 +1,121 @@
+/* Global Style */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6283f0, #ab4cca);
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: rgb(236, 234, 234);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+/* Form Layout */
+form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+input, select {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+/* Button Style */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #5954be;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* Expense Card */
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-left: 5px solid #5b57b5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* Card Text */
+.card h3 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #475569;
+}
+
+/* Delete Button */
+.card button {
+  margin-top: 8px;
+  background: #ef4444;
+}
+
+.card button:hover {
+  background: #dc2626;
+}
+
+/* Summary Section */
+.summary {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.summary h2 {
+  margin-top: 0;
+  color: #0f172a;
+}
+
+/* Currency Converter */
+.converter {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Responsive Layout */
+@media (max-width:600px) {
+
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+}
